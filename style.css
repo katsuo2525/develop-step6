@@ -10,4 +10,15 @@
 .button {
     font-size: 16px;
     padding: 10px 20px;
+    border: 0;
+    background-color: #000;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 5px;
+    margin: 0 5px;
+}
+
+.button:hover {
+    opacity: 0.8;
+    transition: opacity .25s;
 }
